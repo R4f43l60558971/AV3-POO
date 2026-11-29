@@ -1,0 +1,4 @@
+target/
+dist/
+config/firebase-service-account.json
+admin.auth
